@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.1.0"
+  version: "4.1.1"
 
 package:
   name: r-neonutilities
@@ -11,7 +11,7 @@ source:
   url:
     - ${{ cran_mirror }}/src/contrib/neonUtilities_${{ version }}.tar.gz
     - ${{ cran_mirror }}/src/contrib/Archive/neonUtilities/neonUtilities_${{ version }}.tar.gz
-  sha256: bc43e4f52cf1dc4b42d6618983ac63c47397c8e337c30c6de462ee0ed527af7e
+  sha256: 1657f71e2f87c714589d865dc313079a2e0c077a2a8ba510beccea6f91df015e
 
 build:
   number: 0
