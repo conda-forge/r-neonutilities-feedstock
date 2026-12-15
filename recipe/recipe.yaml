@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.0.2"
+  version: "4.1.0"
 
 package:
   name: r-neonutilities
@@ -11,7 +11,7 @@ source:
   url:
     - ${{ cran_mirror }}/src/contrib/neonUtilities_${{ version }}.tar.gz
     - ${{ cran_mirror }}/src/contrib/Archive/neonUtilities/neonUtilities_${{ version }}.tar.gz
-  sha256: 7cad5f6ee3537ff16be2d8fb4082316919dcc58bb611b654079108abf461d44e
+  sha256: bc43e4f52cf1dc4b42d6618983ac63c47397c8e337c30c6de462ee0ed527af7e
 
 build:
   number: 0
@@ -23,10 +23,10 @@ requirements:
     - r-base
     - r-r.utils
     - r-arrow
-    - r-curl
     - r-data.table >=1.17.8
     - r-downloader
     - r-dplyr
+    - r-hdf5r
     - r-httr
     - r-jose
     - r-jsonlite
@@ -38,10 +38,10 @@ requirements:
     - r-base
     - r-r.utils
     - r-arrow
-    - r-curl
     - r-data.table >=1.17.8
     - r-downloader
     - r-dplyr
+    - r-hdf5r
     - r-httr
     - r-jose
     - r-jsonlite
