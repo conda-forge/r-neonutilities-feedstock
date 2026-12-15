@@ -23,10 +23,10 @@ requirements:
     - r-base
     - r-r.utils
     - r-arrow
-    - r-curl
     - r-data.table >=1.17.8
     - r-downloader
     - r-dplyr
+    - r-hdf5r
     - r-httr
     - r-jose
     - r-jsonlite
@@ -38,10 +38,10 @@ requirements:
     - r-base
     - r-r.utils
     - r-arrow
-    - r-curl
     - r-data.table >=1.17.8
     - r-downloader
     - r-dplyr
+    - r-hdf5r
     - r-httr
     - r-jose
     - r-jsonlite
